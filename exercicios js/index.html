@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exercícios JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Lista de Exercícios JavaScript</h1>
+    </header>
+
+    <main>
+        <!-- Seção 1: Declaração de Variáveis -->
+        <section class="secao">
+            <h2> Declaração de Variáveis (let, const, var)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 1.1 - let</h3>
+                <p>Declare uma variável com let que armazena sua idade e mostre o ano de nascimento</p>
+                <button onclick="exercicioLet()">Executar</button>
+                <div id="resultadoLet" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 1.2 - const</h3>
+                <p>Declare uma constante com o valor de PI e calcule a área de um círculo (raio = 5)</p>
+                <button onclick="exercicioConst()">Executar</button>
+                <div id="resultadoConst" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 1.3 - var</h3>
+                <p>Declare uma variável com var e mostre como ela pode ser redeclarada</p>
+                <button onclick="exercicioVar()">Executar</button>
+                <div id="resultadoVar" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 2: Operadores Aritméticos -->
+        <section class="secao">
+            <h2> Operadores Aritméticos (soma, subtração, multiplicação, divisão, resto, potência, raiz)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.1 - Soma</h3>
+                <p>Calcule a soma de 15 + 4</p>
+                <button onclick="exercicioSoma()">Executar</button>
+                <div id="resultadoSoma" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.2 - Subtração</h3>
+                <p>Calcule a subtração de 15 - 4</p>
+                <button onclick="exercicioSubtracao()">Executar</button>
+                <div id="resultadoSubtracao" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.3 - Multiplicação</h3>
+                <p>Calcule a multiplicação de 15 × 4</p>
+                <button onclick="exercicioMultiplicacao()">Executar</button>
+                <div id="resultadoMultiplicacao" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.4 - Divisão</h3>
+                <p>Calcule a divisão de 15 ÷ 4</p>
+                <button onclick="exercicioDivisao()">Executar</button>
+                <div id="resultadoDivisao" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.5 - Resto da divisão</h3>
+                <p>Calcule o resto da divisão de 15 ÷ 4</p>
+                <button onclick="exercicioResto()">Executar</button>
+                <div id="resultadoResto" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.6 - Potência</h3>
+                <p>Calcule 15 elevado à 4ª potência</p>
+                <button onclick="exercicioPotencia()">Executar</button>
+                <div id="resultadoPotencia" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 2.7 - Raiz quadrada</h3>
+                <p>Calcule a raiz quadrada de 15</p>
+                <button onclick="exercicioRaiz()">Executar</button>
+                <div id="resultadoRaiz" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 3: Estruturas Condicionais If -->
+        <section class="secao">
+            <h2> Estruturas Condicionais (if/else)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 3.1 - If Simples</h3>
+                <p>Verifique se um número é positivo (número: 10)</p>
+                <button onclick="exercicioIfSimples()">Executar</button>
+                <div id="resultadoIfSimples" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 3.2 - If Composto</h3>
+                <p>Verifique se um número é par ou ímpar (número: 7)</p>
+                <button onclick="exercicioIfComposto()">Executar</button>
+                <div id="resultadoIfComposto" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 3.3 - If Ternário</h3>
+                <p>Verifique se uma pessoa pode votar (idade: 18 anos)</p>
+                <button onclick="exercicioTernario()">Executar</button>
+                <div id="resultadoTernario" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 3.4 - If Básico (múltiplas condições)</h3>
+                <p>Classifique uma nota (0-10) como Ruim, Regular, Bom ou Excelente (nota: 8.5)</p>
+                <button onclick="exercicioIfBasico()">Executar</button>
+                <div id="resultadoIfBasico" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 4: Operadores Relacionais-->
+        <section class="secao">
+            <h2> Operadores Relacionais (maior, menor, maior igual, menor igual, igual, diferente)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.1 - Maior (>)</h3>
+                <p>Verifique se 15 é maior que 4</p>
+                <button onclick="exercicioMaior()">Executar</button>
+                <div id="resultadoMaior" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.2 - Menor (<)</h3>
+                <p>Verifique se 15 é menor que 4</p>
+                <button onclick="exercicioMenor()">Executar</button>
+                <div id="resultadoMenor" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.3 - Maior ou igual (>=)</h3>
+                <p>Verifique se 15 é maior ou igual a 10</p>
+                <button onclick="exercicioMaiorIgual()">Executar</button>
+                <div id="resultadoMaiorIgual" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.4 - Menor ou igual (<=)</h3>
+                <p>Verifique se 15 é menor ou igual a 10</p>
+                <button onclick="exercicioMenorIgual()">Executar</button>
+                <div id="resultadoMenorIgual" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.5 - Igual (==)</h3>
+                <p>Verifique se 15 é igual a 15</p>
+                <button onclick="exercicioIgual()">Executar</button>
+                <div id="resultadoIgual" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 4.6 - Diferente (!=)</h3>
+                <p>Verifique se 15 é diferente de 4</p>
+                <button onclick="exercicioDiferente()">Executar</button>
+                <div id="resultadoDiferente" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 5: Operadores Lógicos  -->
+        <section class="secao">
+            <h2> Operadores Lógicos (E, OU, NÃO)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 5.1 - AND (&&)</h3>
+                <p>Verifique se 15 é maior que 4 E menor que 20</p>
+                <button onclick="exercicioAnd()">Executar</button>
+                <div id="resultadoAnd" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 5.2 - OR (||)</h3>
+                <p>Verifique se 15 é menor que 4 OU maior que 10</p>
+                <button onclick="exercicioOr()">Executar</button>
+                <div id="resultadoOr" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 5.3 - NOT (!)</h3>
+                <p>Verifique se 15 NÃO é igual a 10</p>
+                <button onclick="exercicioNot()">Executar</button>
+                <div id="resultadoNot" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 6: Switch  -->
+        <section class="secao">
+            <h2>Switch</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 6.1 - Dia da semana</h3>
+                <p>Informe o nome do dia baseado no número (1-7): número 3</p>
+                <button onclick="exercicioSwitch()">Executar</button>
+                <div id="resultadoSwitch" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 7: Laços de Repetição  -->
+        <section class="secao">
+            <h2>Laços de Repetição (while, do while, for, map, forEach)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 7.1 - while</h3>
+                <p>Conte de 1 até 5 usando while</p>
+                <button onclick="exercicioWhile()">Executar</button>
+                <div id="resultadoWhile" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 7.2 - do while</h3>
+                <p>Conte de 1 até 5 usando do while</p>
+                <button onclick="exercicioDoWhile()">Executar</button>
+                <div id="resultadoDoWhile" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 7.3 - for</h3>
+                <p>Calcule a soma dos números de 1 a 10 usando for</p>
+                <button onclick="exercicioFor()">Executar</button>
+                <div id="resultadoFor" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 7.4 - map</h3>
+                <p>Dobre os valores do array [1, 2, 3, 4, 5] usando map</p>
+                <button onclick="exercicioMap()">Executar</button>
+                <div id="resultadoMap" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 7.5 - forEach</h3>
+                <p>Exiba cada elemento do array ['A', 'B', 'C', 'D'] usando forEach</p>
+                <button onclick="exercicioForEach()">Executar</button>
+                <div id="resultadoForEach" class="resultado"></div>
+            </div>
+        </section>
+        
+        <!-- Seção 8: Vetores  -->
+        <section class="secao">
+            <h2>Vetores (busca e somatória)</h2>
+            
+            <div class="exercicio">
+                <h3>Exercício 8.1 - Busca em vetor</h3>
+                <p>Procure o número 7 no array [3, 7, 1, 9, 4, 2, 8]</p>
+                <button onclick="exercicioBuscaVetor()">Executar</button>
+                <div id="resultadoBuscaVetor" class="resultado"></div>
+            </div>
+            
+            <div class="exercicio">
+                <h3>Exercício 8.2 - Somatória</h3>
+                <p>Calcule a soma de todos os elementos do array [10, 20, 30, 40, 50]</p>
+                <button onclick="exercicioSomaVetor()">Executar</button>
+                <div id="resultadoSomaVetor" class="resultado"></div>
+            </div>
+        </section>
+
+   
+    <script src="js/utils.js"></script>
+    <script src="js/variaveis.js"></script>
+    <script src="js/operadoresaritmeticos.js"></script>
+    <script src="js/estruturascondicionais.js"></script>
+    <script src="js/operadoresrelacionais.js"></script>
+    <script src="js/opradoreslogicos.js"></script>
+    <script src="js/swicth.js"></script>
+    <script src="js/lacoderepeticao.js"></script>
+    <script src="js/vetor.js"></script>
+ </main>
+</body>
+</html>
